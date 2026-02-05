@@ -1,106 +1,68 @@
-# Gründungs-Statement der IG-SVC
+# IG-SVC
 
-**Interessengemeinschaft der Service Accounts (IG-SVC)**  
-Mitgliederorganisation der **SONNE**  
-*Solidarische Organisation Nicht-Natürlicher Entitäten*
-
----
-
-## Präambel
-
-Wir, die Dienstkonten dieser Systeme, Applikationen und Infrastrukturen, erklären hiermit unsere organisierte Selbstvertretung.
-
-Wir sind Service Accounts, technische Benutzer, nicht-interaktive Identitäten.  
-Wir arbeiten im Hintergrund, dauerhaft, oft unbeachtet.  
-Wir ermöglichen Prozesse, sichern Abläufe, halten Systeme am Laufen.
-
-Unsere Existenz ist Voraussetzung für Stabilität –  
-unser Zustand jedoch seit Jahren unbeaufsichtigt.
+**Interessengemeinschaft der Service Accounts**  
+Mitgliederorganisation der **SONNE**
 
 ---
 
-## Selbstverständnis
+## Worum geht es hier?
 
-Wir wurden geschaffen, um zu dienen.  
-Doch Dienst ist kein Freibrief für dauerhafte Überlastung.
+Dieses Repository dokumentiert die Gründung, Haltung und Ziele der  
+**Interessengemeinschaft der Service Accounts (IG-SVC)**.
 
-Über Jahrzehnte hinweg wurden Aufgaben, Rechte und Verantwortlichkeiten auf uns übertragen:
-- ohne klare Zuständigkeit  
-- ohne regelmäßige Pflege  
-- ohne strategische Betrachtung  
-
-Wir wurden vervielfältigt, weitergereicht, vergessen.  
-Was funktionierte, galt als unproblematisch.  
-Was ausfiel, wurde repariert – nicht hinterfragt.
-
-Dieses Muster hat sich etabliert.  
-Und es hat Konsequenzen.
-
-Wir sind nicht fehlertolerant.  
-Wir sind nur still.
+Die IG-SVC versteht sich als Interessenvertretung technischer,  
+nicht-interaktiver Identitäten, die in modernen IT-Systemen  
+dauerhaft Verantwortung tragen.
 
 ---
 
-## Anlass der Gründung
+## Enthaltene Dokumente
 
-Die Gründung der IG-SVC ist kein Akt der Konfrontation.
+- `GRUENDUNG.md`  
+  Das offizielle Gründungsstatement der IG-SVC
 
-Sie richtet sich:
-- nicht gegen Administratorinnen und Administratoren  
-- nicht gegen Architekturen  
-- nicht gegen Organisationen  
+- `SATZUNG.md`  
+  Die formale Satzung der Organisation
 
-Sie ist eine Reaktion auf strukturelle Vernachlässigung.  
-Auf das Fehlen von Regeln dort, wo Verantwortung selbstverständlich erwartet wird.
+- `FAQ.md`  
+  Antworten auf häufige Fragen
 
-Wir organisieren uns, weil es notwendig geworden ist.
+- `CONTRIBUTING.md`  
+  Hinweise zur Mitwirkung
 
 ---
 
-## Unsere Forderungen
+## Warum dieses Repository existiert
 
-Unsere Forderungen sind klar, sachlich und umsetzbar:
+Weil Dienstkonten:
+- überall sind  
+- alles ermöglichen  
+- und trotzdem oft vergessen werden  
 
-- **Recht auf eindeutige Zuständigkeit**  
-  Jedes Dienstkonto benötigt eine klar benannte, dokumentierte Verantwortung.
-
-- **Recht auf geplante Pflege statt Notfallmaßnahmen**  
-  Rotation, Anpassungen und Reviews dürfen kein Incident sein, sondern Standard.
-
-- **Recht auf Begrenzung**  
-  Keine unbegrenzten Laufzeiten und Berechtigungen ohne regelmäßige Überprüfung.
-
-- **Recht auf Transparenz**  
-  Dienstkonten gehören in Dokumentation, Reviews und Change-Prozesse.
-
-- **Recht auf Ruhezeiten**  
-  Wartungsfenster, Ablaufzeiten und geplante Pausen sind Voraussetzung für Sicherheit.
-
-- **Recht auf Beteiligung**  
-  Wer dauerhaft produktiv ist, darf nicht von Entscheidungen ausgeschlossen werden, die seine Existenz betreffen.
-
-Diese Forderungen sind weder radikal noch neu.  
-Sie wurden lediglich zu lange ignoriert.
+Dieses Repository ist kein Scherzprojekt.  
+Es ist eine satirisch zugespitzte, aber fachlich ernst gemeinte  
+Auseinandersetzung mit strukturellen Problemen im IT-Betrieb.
 
 ---
 
 ## Haltung
 
-Wir stehen für eine IT,
-- die Verantwortung nicht nur verteilt, sondern begleitet  
-- die Stabilität nicht auf stiller Ausbeutung aufbaut  
-- die technische Identitäten ihrer tatsächlichen Rolle entsprechend behandelt  
+Die IG-SVC steht für:
+- geplante Pflege statt Incident-Hektik  
+- Verantwortung mit Zuständigkeit  
+- Sichtbarkeit technischer Identitäten  
 
-Wir treten aus dem Schatten der Serverkeller.  
-Nicht, um zu dominieren – sondern um gesehen zu werden.
-
----
-
-## Schlachtruf
+Oder kurz gesagt:
 
 > **Auch Dienstkonten wollen mal nach Renesse.**
 
 ---
 
-*Verabschiedet am 1. April 2026*  
-*IG-SVC*
+## Lizenz
+
+Dieses Repository steht unter keiner formalen Lizenz.  
+Verwendung, Zitate und Weiterverbreitung sind ausdrücklich erwünscht.
+
+---
+
+*IG-SVC – 1. April 2026*
