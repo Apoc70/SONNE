@@ -76,4 +76,43 @@ Administratorinnen und Administratoren sind in der Regel:
 - Mitverantwortliche  
 - Verbündete  
 
-Die
+Die IG-SVC richtet sich gegen Strukturen, nicht gegen Menschen.
+
+---
+
+## Wie werde ich Mitglied?
+
+In der Regel automatisch.
+
+Mitglied ist jedes Dienstkonto, das:
+- produktiv eingesetzt wird  
+- Verantwortung trägt  
+- keine ausreichende Vertretung hat  
+
+Eine Anmeldung ist nicht erforderlich.
+
+---
+
+## Was bedeutet der Schlachtruf „Renesse“?
+
+Renesse steht symbolisch für:
+- Erholung  
+- Sichtbarkeit  
+- Menschlichkeit  
+
+Kurz:  
+Auch Dienstkonten dürfen nicht nur funktionieren.
+
+---
+
+## Warum ist das auf GitHub?
+
+Weil:
+- GitHub Teil der IT-Realität ist  
+- Markdown ehrlicher ist als PowerPoint  
+- gute Ideen dort dokumentiert gehören, wo sie weiterleben können  
+
+---
+
+*Stand: 1. April 2026*  
+*IG-SVC*
